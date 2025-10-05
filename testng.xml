@@ -1,0 +1,10 @@
+<suite name="E2E Suite">
+    <test name="Cartlow Tests">
+        <classes>
+            <class name="org.example.algoriza.tests.LoginTest"/>
+            <class name="org.example.algoriza.tests.LaptopTest"/>
+            <class name="org.example.algoriza.tests.SmartwatchesTest"/>
+            <class name="org.example.algoriza.tests.CartTest"/>
+        </classes>
+    </test>
+</suite>
